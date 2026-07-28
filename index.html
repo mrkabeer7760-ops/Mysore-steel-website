@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mysore Steel | Scrap Metal & Recycling</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+
+    <!-- SECTION 1 - HEADER -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="ph-bold ph-recycle"></i>
+                <span>MYSORE STEEL</span>
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
+                <i class="ph ph-list"></i>
+            </button>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#materials" class="nav-link">Materials We Buy</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#commercial" class="nav-link">Commercial Services</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <a href="#contact" class="nav-link">Contact Us</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#pricing" class="btn btn-accent">Check Today's Prices</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- SECTION 2 - HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-bg">
+                <!-- Placeholder for background image -->
+                <div class="overlay"></div>
+            </div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1>Turn Your Scrap into Cash.<br>Get Top Dollar for Your Metal.</h1>
+                    <div class="hero-actions">
+                        <a href="#pickup" class="btn btn-primary">Schedule a Pickup</a>
+                        <a href="#quote" class="btn btn-outline-accent">Get a Quote</a>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-divider"></div>
+        </section>
+
+        <!-- SECTION 3 - LIVE SCRAP PRICES -->
+        <section class="pricing-section" id="pricing">
+            <div class="container">
+                <div class="pricing-card floating-card">
+                    <div class="pricing-header">
+                        <h2>Live Scrap Prices</h2>
+                        <p>Updated Daily</p>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="pricing-table">
+                            <thead>
+                                <tr>
+                                    <th>Category</th>
+                                    <th>Price</th>
+                                    <th>Trend</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Copper (Bright & Shiny)</td>
+                                    <td>₹ 750 /kg</td>
+                                    <td class="trend up"><i class="ph-bold ph-arrow-up"></i></td>
+                                </tr>
+                                <tr>
+                                    <td>Aluminum Cans</td>
+                                    <td>₹ 140 /kg</td>
+                                    <td class="trend up"><i class="ph-bold ph-arrow-up"></i></td>
+                                </tr>
+                                <tr>
+                                    <td>Brass</td>
+                                    <td>₹ 480 /kg</td>
+                                    <td class="trend down"><i class="ph-bold ph-arrow-down"></i></td>
+                                </tr>
+                                <tr>
+                                    <td>Insulated Wire</td>
+                                    <td>₹ 220 /kg</td>
+                                    <td class="trend down"><i class="ph-bold ph-arrow-down"></i></td>
+                                </tr>
+                                <tr>
+                                    <td>Steel/Iron</td>
+                                    <td>₹ 32 /kg</td>
+                                    <td class="trend up"><i class="ph-bold ph-arrow-up"></i></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4 - SERVICES (4-column grid) -->
+        <section class="services-section section-padding" id="commercial">
+            <div class="container">
+                <div class="grid-4">
+                    <a href="#residential-modal" class="card service-card" id="residential-trigger" style="text-decoration: none; color: inherit; display: block;">
+                        <div class="icon-wrapper">
+                            <i class="ph-fill ph-user"></i>
+                        </div>
+                        <h3>Residential Drop-Off</h3>
+                        <p>Convenient public drop-off for residential individuals.</p>
+                    </a>
+                    <a href="#commercial-modal" class="card service-card" id="commercial-trigger" style="text-decoration: none; color: inherit; display: block;">
+                        <div class="icon-wrapper">
+                            <i class="ph-fill ph-factory"></i>
+                        </div>
+                        <h3>Commercial & Industrial Accounts</h3>
+                        <p>Commercial & industrial accounts serviced directly at your site.</p>
+                    </a>
+                    <a href="#rolloff-modal" class="card service-card" id="rolloff-trigger" style="text-decoration: none; color: inherit; display: block;">
+                        <div class="icon-wrapper">
+                            <i class="ph-fill ph-trash"></i>
+                        </div>
+                        <h3>Roll-Off Container Rentals</h3>
+                        <p>Roll-Off container rentals for commercial and industrial clients.</p>
+                    </a>
+                    <a href="#vehicle-modal" class="card service-card" id="vehicle-trigger" style="text-decoration: none; color: inherit; display: block;">
+                        <div class="icon-wrapper">
+                            <i class="ph-fill ph-car"></i>
+                        </div>
+                        <h3>Vehicle Recycling</h3>
+                        <p>Vehicle recycling and crushing operations for commercial clients.</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- SECTION 5 - TESTIMONIAL -->
+        <section class="testimonial-section section-padding bg-light">
+            <div class="container">
+                <div class="testimonial-grid">
+                    <div class="testimonial-content">
+                        <i class="ph-fill ph-quotes"></i>
+                        <h2>"Don't Make Scrap.<br>Recycle It With Us."</h2>
+                        <p class="tagline">Mysore Steel & Recycling</p>
+                    </div>
+                    <div class="testimonial-image">
+                        <!-- Placeholder for scrap yard photo -->
+                        <div class="image-placeholder">
+                            <i class="ph ph-crane"></i>
+                            <p>Scrapyard Image Placeholder</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6 - MATERIALS WE ACCEPT -->
+        <section class="materials-section section-padding" id="materials">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Materials We Accept</h2>
+                </div>
+                <div class="grid-3 materials-grid">
+                    <div class="card material-card">
+                        <i class="ph-fill ph-cylinder"></i>
+                        <span>Copper</span>
+                    </div>
+                    <div class="card material-card">
+                        <i class="ph-fill ph-cooking-pot"></i>
+                        <span>Aluminum</span>
+                    </div>
+                    <div class="card material-card">
+                        <i class="ph-fill ph-intersect"></i>
+                        <span>Stainless Steel</span>
+                    </div>
+                    <div class="card material-card">
+                        <i class="ph-fill ph-desktop"></i>
+                        <span>Electronics (E-Scrap)</span>
+                    </div>
+                    <div class="card material-card">
+                        <i class="ph-fill ph-battery-full"></i>
+                        <span>Lead-Acid Batteries</span>
+                    </div>
+                    <div class="card material-card">
+                        <i class="ph-fill ph-car-profile"></i>
+                        <span>Catalytic Converters</span>
+                    </div>
+                    <div class="card material-card">
+                        <i class="ph-fill ph-barbell"></i>
+                        <span>Iron</span>
+                    </div>
+                    <div class="card material-card">
+                        <i class="ph-fill ph-trumpet"></i>
+                        <span>Brass</span>
+                    </div>
+                    <div class="card material-card">
+                        <i class="ph-fill ph-newspaper"></i>
+                        <span>Paper</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 7 - WHY CHOOSE US -->
+        <section class="why-choose-us section-padding bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Why Choose Us</h2>
+                </div>
+                <div class="grid-4 features-grid">
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="ph-fill ph-currency-circle-dollar"></i>
+                        </div>
+                        <h4>Fair & Transparent Pricing</h4>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="ph-fill ph-lightning"></i>
+                        </div>
+                        <h4>Fast Payments</h4>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="ph-fill ph-leaf"></i>
+                        </div>
+                        <h4>Environmentally Responsible</h4>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-icon">
+                            <i class="ph-fill ph-users-three"></i>
+                        </div>
+                        <h4>Family Owned & Operated</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 8 - FAQ -->
+        <section class="faq-section section-padding" id="faq">
+            <div class="container">
+                <div class="section-header center-align">
+                    <h2 style="color: var(--clr-primary);">Frequently Asked Questions</h2>
+                    <p class="subtitle" style="font-size: 1.15rem; max-width: 700px; margin: 1rem auto 0; color: var(--clr-text);">Got questions about selling your scrap? Find quick answers about our process, payouts, and accepted materials below.</p>
+                </div>
+                
+                <div class="faq-accordion">
+                    <!-- Row 1 (Active) -->
+                    <div class="faq-item active">
+                        <div class="faq-question">
+                            <h4>What documents do I need to bring to sell my scrap?</h4>
+                            <div class="faq-icon">
+                                <i class="ph-bold ph-minus"></i>
+                            </div>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Legally, all sellers must present a valid government-issued photo ID. If you are recycling a complete vehicle, you must also provide the original registration documents (RC book) matching your ID.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Row 2 -->
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>Why do scrap prices change, and how do you calculate them?</h4>
+                            <div class="faq-icon">
+                                <i class="ph-bold ph-plus"></i>
+                            </div>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Scrap prices fluctuate based on global commodities markets, supply and demand, and the purity of the material. We weigh your scrap on certified scales and pay based on the current day's rate for that specific material grade.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Row 3 -->
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>Do you offer pickup services for household scrap?</h4>
+                            <div class="faq-icon">
+                                <i class="ph-bold ph-plus"></i>
+                            </div>
+                        </div>
+                        <div class="faq-answer">
+                            <p>Yes! We offer convenient pickup services for both household and commercial quantities. You can use our online "Schedule a Pickup" tool to request a collection.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Row 4 -->
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>What materials do you absolutely NOT accept?</h4>
+                            <div class="faq-icon">
+                                <i class="ph-bold ph-plus"></i>
+                            </div>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We do not accept hazardous waste, flammable materials, sealed pressurized tanks, radioactive materials, or general household garbage. For specific electronic items like TVs and CRT monitors, please contact us first.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Row 5 -->
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <h4>How do I get paid for my scrap metal?</h4>
+                            <div class="faq-icon">
+                                <i class="ph-bold ph-plus"></i>
+                            </div>
+                        </div>
+                        <div class="faq-answer">
+                            <p>We process payouts immediately upon weighing and grading your material. Payments are typically made via cash or instant bank transfer, depending on the transaction size and local regulations.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="faq-cta center-align" style="margin-top: 3rem;">
+                    <p style="color: var(--clr-text); display: inline-block; margin-right: 0.5rem; font-size: 1.1rem;">Still have an unanswered question?</p>
+                    <a href="#contact" class="text-accent" style="font-weight: 700; font-size: 1.1rem; text-decoration: none; color: var(--clr-accent);">Contact Our Team Directly</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 9 - CONTACT US -->
+        <section class="contact-section section-padding bg-light" id="contact">
+            <div class="container">
+                <div class="section-header center-align">
+                    <h2 class="text-primary" style="font-weight: 700;">Contact Us & Location</h2>
+                    <p class="subtitle" style="font-size: 1.15rem; max-width: 700px; margin: 1rem auto 0; color: var(--clr-text);">Have a question or need to find our yard? Reach out to our team today.</p>
+                </div>
+                
+                <div class="contact-page-grid">
+                    <!-- Left Column: Yard Info & Map -->
+                    <div class="contact-info-col">
+                        <div class="info-list">
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="ph-fill ph-map-pin"></i>
+                                </div>
+                                <div class="info-text">
+                                    <strong>Address:</strong>
+                                    <p>123 Industrial Park Road, Mysore. <br><a href="#" style="color: var(--clr-accent); text-decoration: underline; font-size: 0.95rem;">(Click for Directions)</a></p>
+                                </div>
+                            </div>
+                            
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="ph-fill ph-phone"></i>
+                                </div>
+                                <div class="info-text">
+                                    <strong>Call Dispatch:</strong>
+                                    <p style="color: var(--clr-primary); font-weight: 700; font-size: 1.1rem; margin-top: 0.25rem;">+91 XXXXX XXXXX</p>
+                                </div>
+                            </div>
+                            
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="ph-fill ph-envelope"></i>
+                                </div>
+                                <div class="info-text">
+                                    <strong>Email:</strong>
+                                    <p>info@mysoresteel.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="info-item">
+                                <div class="info-icon">
+                                    <i class="ph-fill ph-clock"></i>
+                                </div>
+                                <div class="info-text">
+                                    <strong>Business Hours:</strong>
+                                    <p>Mon - Sat: 8:00 AM - 6:00 PM | Sunday: Closed</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="map-container">
+                            <div class="map-graphic center-align">
+                                <i class="ph-fill ph-map-trifold" style="font-size: 3rem; color: #a0aec0; margin-bottom: 0.5rem;"></i>
+                                <p style="color: #718096; font-weight: 500;">Google Maps Embedded View</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Right Column: Contact Form -->
+                    <div class="contact-form-col">
+                        <div class="contact-form-card card">
+                            <h3 style="color: #334155; font-weight: 700; margin-bottom: 2rem; font-size: 1.5rem;">Send Us a Message</h3>
+                            <form action="#" method="POST" class="page-contact-form">
+                                <div class="form-group">
+                                    <label for="contact-name">Full Name</label>
+                                    <input type="text" id="contact-name" class="form-control" placeholder="Enter your full name" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="contact-phone">Phone Number</label>
+                                    <input type="tel" id="contact-phone" class="form-control" placeholder="Enter your phone number" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="contact-email">Email Address</label>
+                                    <input type="email" id="contact-email" class="form-control" placeholder="Enter your email address">
+                                </div>
+                                
+                                <div class="form-group" style="margin-bottom: 2rem;">
+                                    <label for="contact-msg">Message</label>
+                                    <textarea id="contact-msg" class="form-control" rows="5" placeholder="How can we help you today?" required></textarea>
+                                </div>
+                                
+                                <button type="submit" class="btn btn-accent btn-lg" style="width: 100%;">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- SECTION 8 - FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo footer-logo">
+                        <i class="ph-bold ph-recycle"></i>
+                        <span>MYSORE STEEL<br><small>& RECYCLING</small></span>
+                    </a>
+                </div>
+                
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#contact">Contact Us</a>
+                </div>
+                
+                <div class="footer-contact">
+                    <div class="contact-item">
+                        <i class="ph-fill ph-map-pin"></i>
+                        <p>123 Industrial Phase 1,<br>Mysore, KA 570001</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="ph-fill ph-phone"></i>
+                        <p>(0821) 123-4567</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="ph-fill ph-envelope"></i>
+                        <p>info@mysoresteel.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="ph-fill ph-clock"></i>
+                        <p>Operating Hours<br>8:30 AM - 5:00 PM</p>
+                    </div>
+                </div>
+                
+                <div class="footer-map">
+                    <div class="map-placeholder">
+                        <img src="https://via.placeholder.com/300x150/0B2545/FFFFFF?text=Google+Map" alt="Map Location" />
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="copyright">
+                    &copy; 2026 Mysore Steel & Recycling
+                </div>
+                <div class="legal-links">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL: Get a Custom Quote -->
+    <div class="modal-overlay" id="quote-modal">
+        <div class="modal-container">
+            <button class="modal-close" id="modal-close-btn" aria-label="Close modal">
+                <i class="ph-bold ph-x"></i>
+            </button>
+            
+            <div class="modal-header">
+                <h2>GET A CUSTOM QUOTE</h2>
+                <p>Tell us about your scrap. We'll give you an honest, competitive rate.</p>
+            </div>
+            
+            <div class="modal-body">
+                <form id="quote-form">
+                    <!-- Section 1 -->
+                    <div class="form-section">
+                        <h3>1. Your Contact Details</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fullName">Full Name *</label>
+                                <input type="text" id="fullName" name="fullName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="company">Company Name</label>
+                                <input type="text" id="company" name="company">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Section 2 -->
+                    <div class="form-section">
+                        <h3>2. Material Information</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="materialCategory">Material Category *</label>
+                                <select id="materialCategory" name="materialCategory" required>
+                                    <option value="" disabled selected>Select category...</option>
+                                    <option value="Copper">Copper</option>
+                                    <option value="Aluminum">Aluminum</option>
+                                    <option value="Brass">Brass</option>
+                                    <option value="Steel/Iron">Steel/Iron</option>
+                                    <option value="E-Scrap">E-Scrap</option>
+                                    <option value="Vehicles">Vehicles</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="estimatedWeight">Estimated Weight *</label>
+                                <select id="estimatedWeight" name="estimatedWeight" required>
+                                    <option value="" disabled selected>Select weight...</option>
+                                    <option value="<100 lbs">&lt; 100 lbs</option>
+                                    <option value="100-500 lbs">100 - 500 lbs</option>
+                                    <option value="500-1000 lbs">500 - 1000 lbs</option>
+                                    <option value="Over 1000 lbs">Over 1000 lbs</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="condition">Condition/Description</label>
+                            <textarea id="condition" name="condition" rows="3" placeholder="Describe your scrap, e.g., stripped wire, rusty pipe, etc."></textarea>
+                        </div>
+                    </div>
+
+                    <!-- Section 3 -->
+                    <div class="form-section">
+                        <h3>3. Photo Upload & Logistics</h3>
+                        
+                        <div class="form-group">
+                            <label>Upload Material Photos (Max 2)</label>
+                            <div class="file-upload-zone">
+                                <i class="ph ph-camera"></i>
+                                <p>Drag & Drop or Click to Upload (Max 10MB total)</p>
+                                <input type="file" id="photos" name="photos" accept="image/*" multiple>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>How do you want to deliver?</label>
+                            <div class="delivery-options">
+                                <label class="delivery-radio">
+                                    <input type="radio" name="deliveryMethod" value="dropoff" checked>
+                                    <div class="radio-content">
+                                        <i class="ph-fill ph-forklift"></i>
+                                        <span>I will drop it off</span>
+                                    </div>
+                                </label>
+                                <label class="delivery-radio">
+                                    <input type="radio" name="deliveryMethod" value="pickup">
+                                    <div class="radio-content">
+                                        <i class="ph-fill ph-truck"></i>
+                                        <span>I need a pickup service</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Conditional Field -->
+                        <div class="form-group" id="pickup-address-group" style="display: none;">
+                            <label for="pickupAddress">Pickup Address / Zip Code *</label>
+                            <input type="text" id="pickupAddress" name="pickupAddress" placeholder="Enter your full address or Zip Code">
+                        </div>
+                    </div>
+
+                    <div class="modal-footer">
+                        <button type="submit" class="btn btn-accent btn-lg submit-btn" style="width: 100%; font-size: 1.125rem;">REQUEST CUSTOM QUOTE</button>
+                        
+                        <div class="trust-icons">
+                            <div class="trust-item"><i class="ph-fill ph-certificate"></i> ISO Certified</div>
+                            <div class="trust-item"><i class="ph-fill ph-leaf"></i> Eco-Friendly</div>
+                            <div class="trust-item"><i class="ph-fill ph-lightning"></i> Fast Payment</div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL: Schedule a Pickup Wizard -->
+    <div class="modal-overlay" id="pickup-modal">
+        <div class="modal-container wizard-container">
+            <button class="modal-close" id="pickup-close-btn" aria-label="Close modal">
+                <i class="ph-bold ph-x"></i>
+            </button>
+            
+            <div class="wizard-header">
+                <div class="wizard-logo">
+                    <i class="ph-bold ph-recycle"></i>
+                    <span>MYSORE STEEL</span>
+                </div>
+                <div class="wizard-progress">
+                    <div class="progress-step active" data-step="1">Step 1: Location</div>
+                    <div class="progress-step" data-step="2">Step 2: Materials</div>
+                    <div class="progress-step" data-step="3">Step 3: Schedule</div>
+                </div>
+            </div>
+            
+            <div class="modal-body wizard-body">
+                <form id="pickup-form">
+                    
+                    <!-- STEP 1: Location & Access -->
+                    <div class="wizard-panel active" id="step-1">
+                        <div class="panel-header">
+                            <i class="ph-fill ph-map-pin"></i>
+                            <h3>Step 1: Location & Access Details</h3>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="pickupName">Full Name / Company Name *</label>
+                                <input type="text" id="pickupName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="pickupPhone">Primary Phone *</label>
+                                <input type="tel" id="pickupPhone" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="pickupEmail">Email Address</label>
+                                <input type="email" id="pickupEmail">
+                            </div>
+                            <div class="form-group">
+                                <label for="propertyType">Property Type *</label>
+                                <select id="propertyType" required>
+                                    <option value="" disabled selected>Select property type...</option>
+                                    <option value="Residential">Residential</option>
+                                    <option value="Commercial">Commercial</option>
+                                    <option value="Construction Site">Construction Site</option>
+                                    <option value="Industrial">Industrial</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="pickupLocation">Precise Pickup Address *</label>
+                            <input type="text" id="pickupLocation" placeholder="Street, City, State, ZIP" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="accessNotes">Site Access Notes</label>
+                            <textarea id="accessNotes" rows="2" placeholder="Gate codes, parking details, etc."></textarea>
+                        </div>
+                        <div class="wizard-actions right-align">
+                            <button type="button" class="btn btn-primary btn-next">Next: Materials <i class="ph-bold ph-arrow-right"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- STEP 2: Materials & Equipment -->
+                    <div class="wizard-panel" id="step-2">
+                        <div class="panel-header">
+                            <i class="ph-fill ph-package"></i>
+                            <h3>Step 2: Material & Equipment Needs</h3>
+                        </div>
+                        <div class="form-group">
+                            <label for="primaryMaterial">Primary Material Type *</label>
+                            <select id="primaryMaterial" required>
+                                <option value="" disabled selected>Select material...</option>
+                                <option value="Copper">Copper</option>
+                                <option value="Steel">Steel</option>
+                                <option value="Aluminum">Aluminum</option>
+                                <option value="Mixed Scrap">Mixed Scrap</option>
+                                <option value="Vehicles">Vehicles</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Estimated Volume *</label>
+                            <div class="volume-grid">
+                                <label class="volume-btn">
+                                    <input type="radio" name="volume" value="Pickup Truck Load" required>
+                                    <div class="volume-content">
+                                        <i class="ph-fill ph-truck"></i>
+                                        <span>Small Pickup Truck</span>
+                                    </div>
+                                </label>
+                                <label class="volume-btn">
+                                    <input type="radio" name="volume" value="1-2 Pallets">
+                                    <div class="volume-content">
+                                        <i class="ph-fill ph-squares-four"></i>
+                                        <span>1-2 Pallets</span>
+                                    </div>
+                                </label>
+                                <label class="volume-btn">
+                                    <input type="radio" name="volume" value="3-5 Pallets">
+                                    <div class="volume-content">
+                                        <i class="ph-fill ph-stack"></i>
+                                        <span>3-5 Pallets</span>
+                                    </div>
+                                </label>
+                                <label class="volume-btn">
+                                    <input type="radio" name="volume" value="10-yard Dumpster">
+                                    <div class="volume-content">
+                                        <i class="ph-fill ph-trash"></i>
+                                        <span>10-yard Dumpster</span>
+                                    </div>
+                                </label>
+                                <label class="volume-btn">
+                                    <input type="radio" name="volume" value="20-yard Dumpster">
+                                    <div class="volume-content">
+                                        <i class="ph-fill ph-trash"></i>
+                                        <span>20-yard Dumpster</span>
+                                    </div>
+                                </label>
+                                <label class="volume-btn">
+                                    <input type="radio" name="volume" value="Over 5 Tons">
+                                    <div class="volume-content">
+                                        <i class="ph-fill ph-scales"></i>
+                                        <span>Over 5 Tons</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="equipment-checks form-row">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="needContainer">
+                                <span>Need a roll-off container dropped?</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="hasForklift">
+                                <span>Forklift available on site?</span>
+                            </label>
+                        </div>
+
+                        <div class="wizard-actions space-between">
+                            <button type="button" class="btn btn-outline-grey btn-prev"><i class="ph-bold ph-arrow-left"></i> Back</button>
+                            <button type="button" class="btn btn-primary btn-next">Next: Schedule <i class="ph-bold ph-arrow-right"></i></button>
+                        </div>
+                    </div>
+
+                    <!-- STEP 3: Preferred Schedule & Review -->
+                    <div class="wizard-panel" id="step-3">
+                        <div class="panel-header">
+                            <i class="ph-fill ph-calendar"></i>
+                            <h3>Step 3: Preferred Schedule & Review</h3>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="preferredDate">Preferred Date *</label>
+                                <input type="date" id="preferredDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="preferredTime">Preferred Time Window *</label>
+                                <select id="preferredTime" required>
+                                    <option value="" disabled selected>Select time window...</option>
+                                    <option value="Morning">Morning (8 AM - 12 PM)</option>
+                                    <option value="Afternoon">Afternoon (12 PM - 4 PM)</option>
+                                </select>
+                                <small class="note">Time windows are preferences. Dispatch will confirm final schedule.</small>
+                            </div>
+                        </div>
+
+                        <div class="summary-box">
+                            <h4>Pickup Request Summary</h4>
+                            <p><strong>Location:</strong> <span id="sum-location">--</span></p>
+                            <p><strong>Material:</strong> <span id="sum-material">--</span> (<span id="sum-volume">--</span>)</p>
+                            <p><strong>Contact:</strong> <span id="sum-contact">--</span></p>
+                        </div>
+
+                        <div class="wizard-actions space-between">
+                            <button type="button" class="btn btn-outline-grey btn-prev"><i class="ph-bold ph-arrow-left"></i> Back</button>
+                            <button type="submit" class="btn btn-accent btn-lg submit-pickup-btn" style="flex: 1; margin-left: 1rem;">SUBMIT PICKUP REQUEST</button>
+                        </div>
+                    </div>
+
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL: Residential Drop-Off -->
+    <div class="modal-overlay" id="residential-modal">
+        <div class="modal-container" style="max-width: 950px; max-height: 90vh; overflow-y: auto;">
+            <button class="modal-close" id="residential-close-btn" aria-label="Close modal">
+                <i class="ph-bold ph-x"></i>
+            </button>
+            <div class="modal-body" style="padding: 1rem 2rem;">
+                <section class="residential-detail" id="residential" style="background: transparent; padding-top: 1.5rem; margin-bottom: 0;">
+                    <div class="container" style="max-width: 100%; padding: 0;">
+                        <div class="section-header center-align" style="margin-bottom: 2rem;">
+                            <h2 class="text-primary" style="color: var(--clr-primary);">Residential Drop-Off</h2>
+                            <p class="subtitle" style="font-size: 1.1rem; max-width: 600px; margin: 0 auto;">Fast, friendly, and honest public recycling. Turn your household scrap into instant cash.</p>
+                        </div>
+                        
+                        <div class="residential-grid" style="margin-bottom: 1rem;">
+                            <!-- Left Column: Process & Rules -->
+                            <div class="res-left-col card">
+                                <h3>The Process</h3>
+                                <p>Our process is simple. Drive in, have your materials weighed on our certified scales, and get paid immediately. Please bring a valid Government ID, as it is legally required for all transactions.</p>
+                                
+                                <div class="not-accepted">
+                                    <h4 class="text-danger">What We Don't Accept</h4>
+                                    <ul class="reject-list">
+                                        <li><i class="ph-bold ph-x text-danger"></i> Hazardous waste</li>
+                                        <li><i class="ph-bold ph-x text-danger"></i> Flammable materials</li>
+                                        <li><i class="ph-bold ph-x text-danger"></i> TVs and Monitors</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <!-- Right Column: What We Buy -->
+                            <div class="res-right-col">
+                                <h3 class="text-primary" style="color: var(--clr-primary);">Common Household Scrap We Buy</h3>
+                                <div class="household-grid">
+                                    <div class="household-card">
+                                        <i class="ph-fill ph-cylinder"></i>
+                                        <span>Aluminum Cans</span>
+                                    </div>
+                                    <div class="household-card">
+                                        <i class="ph-fill ph-plug"></i>
+                                        <span>Old Appliances (Washers, Dryers)</span>
+                                    </div>
+                                    <div class="household-card">
+                                        <i class="ph-fill ph-wrench"></i>
+                                        <span>Copper Pipes & Wiring</span>
+                                    </div>
+                                    <div class="household-card">
+                                        <i class="ph-fill ph-cooking-pot"></i>
+                                        <span>Stainless Steel Sinks & Pans</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="residential-cta" style="margin-top: 2rem; padding-top: 2rem; padding-bottom: 1rem; border-top: 1px solid var(--clr-border);">
+                            <a href="#pricing" class="btn btn-accent btn-lg" id="res-rates-btn">View Today's Fixed Rates</a>
+                            <a href="#contact" class="btn btn-outline-primary btn-lg">Get Directions to Yard</a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+    <!-- MODAL: Commercial & Industrial Accounts -->
+    <div class="modal-overlay" id="commercial-modal">
+        <div class="modal-container" style="max-width: 1000px; max-height: 90vh; overflow-y: auto;">
+            <button class="modal-close" id="commercial-close-btn" aria-label="Close modal">
+                <i class="ph-bold ph-x"></i>
+            </button>
+            <div class="modal-body" style="padding: 0;">
+                <section class="commercial-detail" style="background: transparent; padding: 2.5rem 1.5rem; margin-bottom: 0;">
+                    <div class="container" style="max-width: 100%; padding: 0;">
+                        <div class="section-header center-align" style="margin-bottom: 3rem;">
+                            <h2 class="text-primary" style="color: var(--clr-primary); font-size: 2.2rem; font-weight: 700;">Commercial & Industrial Accounts</h2>
+                            <p class="subtitle" style="font-size: 1.15rem; max-width: 700px; margin: 1rem auto 0; color: var(--clr-text);">High-volume processing, custom pricing, and dedicated support for contractors and factories.</p>
+                        </div>
+                        
+                        <div class="commercial-grid">
+                            <!-- Column 1 -->
+                            <div class="commercial-card">
+                                <div class="comm-icon">
+                                    <i class="ph-fill ph-chart-line-up"></i>
+                                </div>
+                                <h3>Custom Volume Pricing</h3>
+                                <p>We offer highly competitive, tailored rates for high-volume loads and recurring commercial suppliers.</p>
+                            </div>
+                            <!-- Column 2 -->
+                            <div class="commercial-card">
+                                <div class="comm-icon">
+                                    <i class="ph-fill ph-clock-countdown"></i>
+                                </div>
+                                <h3>Fast-Track Weigh-Ins</h3>
+                                <p>Skip the line. Our commercial clients get priority weighing and rapid unloading to keep your crews moving.</p>
+                            </div>
+                            <!-- Column 3 -->
+                            <div class="commercial-card">
+                                <div class="comm-icon">
+                                    <i class="ph-fill ph-shield-check"></i>
+                                </div>
+                                <h3>Reliable Payouts</h3>
+                                <p>Transparent grading and consistent, on-time payments for your business.</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Materials Handled Banner -->
+                        <div class="commercial-banner">
+                            <div class="banner-content">
+                                <p>Handling all industrial scrap including: <strong>Heavy Machinery, Structural Steel, Bulk Copper Wire, and Demolition Debris.</strong></p>
+                            </div>
+                            <div class="banner-action">
+                                <a href="#quote" class="btn btn-accent btn-lg" id="comm-quote-btn" style="white-space: nowrap;">Get a Custom Quote</a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- MODAL: Roll-Off Container Rentals -->
+    <div class="modal-overlay" id="rolloff-modal">
+        <div class="modal-container" style="max-width: 950px; max-height: 90vh; overflow-y: auto;">
+            <button class="modal-close" id="rolloff-close-btn" aria-label="Close modal">
+                <i class="ph-bold ph-x"></i>
+            </button>
+            <div class="modal-body" style="padding: 0;">
+                <section class="rolloff-detail" style="background: transparent; padding: 2.5rem 1.5rem; margin-bottom: 0;">
+                    <div class="container" style="max-width: 100%; padding: 0;">
+                        <div class="section-header center-align" style="margin-bottom: 1rem;">
+                            <h2 class="text-primary" style="color: var(--clr-primary); font-size: 2.2rem; font-weight: 700;">Roll-Off Container Rentals</h2>
+                            <p class="subtitle" style="font-size: 1.15rem; max-width: 700px; margin: 1rem auto 0; color: var(--clr-text);">Keep your job site clean and profitable with our rapid drop-off and swap services.</p>
+                        </div>
+                        
+                        <div class="rolloff-top-text center-align" style="margin-bottom: 3rem;">
+                            <p style="font-size: 1.1rem; line-height: 1.6; color: var(--clr-text); max-width: 800px; margin: 0 auto;">Perfect for construction sites, factory floors, and large-scale cleanouts. We deliver the bin, you fill it with scrap, and we haul it away for processing.</p>
+                        </div>
+                        
+                        <div class="rolloff-grid">
+                            <!-- Card 1 -->
+                            <div class="rolloff-card">
+                                <div class="rolloff-icon">
+                                    <i class="ph-fill ph-trash" style="font-size: 2.5rem;"></i>
+                                </div>
+                                <h3>10-Yard Bin</h3>
+                                <p>Ideal for heavy materials, small renovations, or tight spaces.</p>
+                            </div>
+                            <!-- Card 2 -->
+                            <div class="rolloff-card">
+                                <div class="rolloff-icon">
+                                    <i class="ph-fill ph-trash" style="font-size: 3.25rem;"></i>
+                                </div>
+                                <h3>20-Yard Bin</h3>
+                                <p>The standard for roofing metal, mid-sized construction, and warehouse cleanouts.</p>
+                            </div>
+                            <!-- Card 3 -->
+                            <div class="rolloff-card">
+                                <div class="rolloff-icon">
+                                    <i class="ph-fill ph-trash" style="font-size: 4rem;"></i>
+                                </div>
+                                <h3>40-Yard Bin</h3>
+                                <p>Maximum capacity for major demolition, structural steel, and large industrial jobs.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="rolloff-cta center-align" style="margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--clr-border);">
+                            <a href="#pickup" class="btn btn-accent btn-lg" id="rolloff-schedule-btn" style="display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;"><i class="ph-bold ph-truck"></i> Schedule a Container Drop-Off</a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+    <!-- MODAL: Vehicle Recycling -->
+    <div class="modal-overlay" id="vehicle-modal">
+        <div class="modal-container" style="max-width: 950px; max-height: 90vh; overflow-y: auto;">
+            <button class="modal-close" id="vehicle-close-btn" aria-label="Close modal">
+                <i class="ph-bold ph-x"></i>
+            </button>
+            <div class="modal-body" style="padding: 0;">
+                <section class="vehicle-detail" style="background: transparent; padding: 2.5rem 1.5rem; margin-bottom: 0;">
+                    <div class="container" style="max-width: 100%; padding: 0;">
+                        <div class="section-header center-align" style="margin-bottom: 3rem;">
+                            <h2 class="text-primary" style="color: var(--clr-primary); font-size: 2.2rem; font-weight: 700;">Vehicle & Auto Recycling</h2>
+                            <p class="subtitle" style="font-size: 1.15rem; max-width: 700px; margin: 1rem auto 0; color: var(--clr-text);">Turn your end-of-life vehicles into cash with our legally compliant dismantling process.</p>
+                        </div>
+                        
+                        <div class="vehicle-grid">
+                            <!-- Left Column: Logistics -->
+                            <div class="vehicle-logistics card" style="padding: 2.5rem; box-shadow: var(--shadow-sm); border: 1px solid var(--clr-border);">
+                                <h3 style="color: var(--clr-primary); margin-bottom: 1.25rem; font-size: 1.35rem;">Important Requirements</h3>
+                                <ul class="req-list">
+                                    <li><i class="ph-bold ph-check-circle" style="color: var(--clr-accent);"></i> Must provide the original RC Book / Title.</li>
+                                    <li><i class="ph-bold ph-check-circle" style="color: var(--clr-accent);"></i> Must provide a valid Government ID matching the title.</li>
+                                </ul>
+                                
+                                <h3 style="color: var(--clr-primary); margin-bottom: 1.25rem; margin-top: 2.5rem; font-size: 1.35rem;">Transportation</h3>
+                                <p style="font-size: 1.05rem; line-height: 1.6; color: var(--clr-text);">Bring your vehicle directly to our yard, or contact us to arrange professional towing services for non-running cars.</p>
+                                
+                                <div style="margin-top: 2.5rem;">
+                                    <a href="#quote" class="btn btn-accent btn-lg" id="vehicle-quote-btn" style="width: 100%; justify-content: center;">Get a Quote for Your Vehicle</a>
+                                </div>
+                            </div>
+                            
+                            <!-- Right Column: Eco Process -->
+                            <div class="vehicle-eco-card">
+                                <div class="eco-icon">
+                                    <i class="ph-fill ph-leaf"></i>
+                                </div>
+                                <h3 style="margin-bottom: 1.5rem; font-size: 1.4rem;">Eco-Friendly Processing</h3>
+                                <p style="font-size: 1.1rem; line-height: 1.7;">We drain and safely dispose of all hazardous fluids (oil, coolant), recycle lead-acid batteries properly, and ensure the steel and aluminum are recovered sustainably.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js?v=2"></script>
+</body>
+</html>

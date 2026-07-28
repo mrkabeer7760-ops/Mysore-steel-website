@@ -1,0 +1,14 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments (if you ever use one)
+venv/
+env/
+.env
+
+# Application Database/Submissions
+# We ignore this so you don't accidentally upload real customer data to GitHub!
+backend/data/submissions.json
